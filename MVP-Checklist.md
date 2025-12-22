@@ -4,9 +4,9 @@
 - [x] Add ReadMe
 
 ### Backend Scaffolding (0.5d)
-- [ ] Virtual env + install: FastAPI, Uvicorn, SQLAlchemy, Alembic, psycopg2, python-jose
-- [ ] Project structure: app/, models/, routes/, schemas/
-- [ ] DB connection
+- [x] Project structure: app/, models/, routes/, schemas/
+- [x] Virtual env + install: FastAPI, Uvicorn
+- [ ] Database Connection:  SQLAlchemy, Alembic, psycopg2, python-jose
 - [ ] CORS config
 
 ### Frontend Scaffolding (0.5d)
