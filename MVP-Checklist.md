@@ -6,7 +6,7 @@
 ### Backend Scaffolding (0.5d)
 - [x] Project structure: app/, models/, routes/, schemas/
 - [x] Virtual env + install: FastAPI, Uvicorn
-- [ ] Database Connection:  SQLAlchemy, Alembic, psycopg2, python-jose
+- [x] Database Connection:  SQLAlchemy, Alembic, psycopg2, python-jose
 - [ ] CORS config
 
 ### Frontend Scaffolding (0.5d)
