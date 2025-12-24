@@ -9,18 +9,18 @@
 - [x] Database Connection:  SQLAlchemy, Alembic, psycopg2, python-jose
 - [ ] CORS config
 
-### Frontend Scaffolding (0.5d)
-- [ ] `npm create vite@latest frontend -- --template react-ts`
-- [ ] Install: React Router, React Query, Axios, @auth0/auth0-react
-- [ ] Project structure: components/, pages/, api/, types/
-- [ ] API client + React Query provider
-
 ### User Creation & Auth0 (1-2d)
 - [ ] Create Auth0 app + get credentials
 - [ ] Backend: User model (with Auth0 user ID), first migration
 - [ ] Backend: Auth0 token verification, protected routes
 - [ ] Frontend: Auth0Provider setup, login/logout
 - [ ] Test: login → token → protected routes → logout
+
+### Frontend Scaffolding (0.5d)
+- [ ] `npm create vite@latest frontend -- --template react-ts`
+- [ ] Install: React Router, React Query, Axios, @auth0/auth0-react
+- [ ] Project structure: components/, pages/, api/, types/
+- [ ] API client + React Query provider
 
 ### Connection (0.5d)
 - [ ] `.env` files (DB + API + Auth0 URLs)
