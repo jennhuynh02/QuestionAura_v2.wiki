@@ -7,7 +7,8 @@
 - [x] Project structure: app/, models/, routes/, schemas/
 - [x] Virtual env + install: FastAPI, Uvicorn
 - [x] Database Connection:  SQLAlchemy, Alembic, psycopg2, python-jose
-- [ ] CORS config
+- [x] CORS config
+- [x] Add sample `.env.example` file for environment variables
 
 ### User Creation & Auth0 (1-2d)
 - [ ] Create Auth0 app + get credentials
