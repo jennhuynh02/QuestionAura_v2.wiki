@@ -11,8 +11,8 @@
 - [x] Add sample `.env.example` file for environment variables
 
 ### User Creation & Auth0 (1d)
-- [ ] Create Auth0 app + get credentials
-- [ ] Backend: User model (with Auth0 user ID), first migration
+- [x] Create Auth0 app + get credentials
+- [x] Backend: User model (with Auth0 user ID), first migration
 - [ ] Backend: Auth0 token verification, protected routes
 - [ ] Frontend: Auth0Provider setup, login/logout
 - [ ] Test: login → token → protected routes → logout
@@ -24,7 +24,7 @@
 - [ ] API client + React Query provider
 
 ### Connection (0.5d)
-- [ ] `.env` files (DB + API + Auth0 URLs)
+- [x] `.env` files (DB + API + Auth0 URLs)
 - [ ] Test end-to-end with auth
 
 ### View Questions (2d)
