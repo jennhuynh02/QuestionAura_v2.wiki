@@ -58,14 +58,14 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 <summary><b>Design & UI - Login Page (0.5d)</b> 🔄 IN PROGRESS</summary>
 
 **Figma Make:**
-- [ ] Reference original QuestionAura design
-- [ ] Design login page in Figma Make
+- [x] Reference original QuestionAura design
+- [x] Design login page in Figma Make
 - [ ] Set up design tokens (colors, typography, spacing)
 - [ ] Create component library for reusable elements
 - [ ] Export components/design system
 
 **Frontend Implementation:**
-- [ ] Create Login page component
+- [x] Create Login page component
 - [ ] Style with design tokens from Figma
 - [ ] Integrate Auth0 login button
 - [ ] Add loading and error states
