@@ -55,7 +55,30 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 </details>
 
 <details open>
-<summary><b>User Persistence & Caching (1d)</b> 🔄 IN PROGRESS</summary>
+<summary><b>Design & UI - Login Page (0.5d)</b> 🔄 IN PROGRESS</summary>
+
+**Figma Make:**
+- [ ] Reference original QuestionAura design
+- [ ] Design login page in Figma Make
+- [ ] Set up design tokens (colors, typography, spacing)
+- [ ] Create component library for reusable elements
+- [ ] Export components/design system
+
+**Frontend Implementation:**
+- [ ] Create Login page component
+- [ ] Style with design tokens from Figma
+- [ ] Integrate Auth0 login button
+- [ ] Add loading and error states
+- [ ] Responsive design (mobile/desktop)
+
+**Testing:**
+- [ ] Test login page UI on different screen sizes
+- [ ] Verify design matches Figma mockup
+
+</details>
+
+<details>
+<summary><b>User Persistence & Caching (1d)</b> ⏳ TODO</summary>
 
 **Backend:**
 - [ ] `POST /users` - Create user in DB after first Auth0 login
@@ -75,7 +98,6 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 - [ ] Test: logout clears cache
 
 </details>
-
 <details>
 <summary><b>View Questions (2d)</b> ⏳ TODO</summary>
 
