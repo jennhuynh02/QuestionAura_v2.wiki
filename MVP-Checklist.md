@@ -13,7 +13,7 @@
 ### User Creation & Auth0 (1d)
 - [x] Create Auth0 app + get credentials
 - [x] Backend: User model (with Auth0 user ID), first migration
-- [ ] Backend: Auth0 token verification, protected routes
+- [x] Backend: Auth0 token verification, protected routes
 - [ ] Frontend: Auth0Provider setup, login/logout
 - [ ] Test: login → token → protected routes → logout
 
