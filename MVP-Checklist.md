@@ -14,18 +14,18 @@
 - [x] Create Auth0 app + get credentials
 - [x] Backend: User model (with Auth0 user ID), first migration
 - [x] Backend: Auth0 token verification, protected routes
-- [ ] Frontend: Auth0Provider setup, login/logout
-- [ ] Test: login → token → protected routes → logout
+- [x] Frontend: Auth0Provider setup, login/logout
+- [x] Test: login → token → protected routes → logout
 
 ### Frontend Scaffolding (0.5d)
-- [ ] `npm create vite@latest frontend -- --template react-ts`
-- [ ] Install: React Router, React Query, Axios, @auth0/auth0-react
-- [ ] Project structure: components/, pages/, api/, types/
-- [ ] API client + React Query provider
+- [x] `npm create vite@latest frontend -- --template react-ts`
+- [x] Install: React Router, React Query, Axios, @auth0/auth0-react
+- [x] Project structure: components/, pages/, api/, types/
+- [x] API client + React Query provider
 
 ### Connection (0.5d)
 - [x] `.env` files (DB + API + Auth0 URLs)
-- [ ] Test end-to-end with auth
+- [x] Test end-to-end with auth
 
 ### View Questions (2d)
 - [ ] Backend: Question, Answer, Vote models + migration
