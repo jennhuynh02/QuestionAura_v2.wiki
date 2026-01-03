@@ -26,23 +26,27 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 </details>
 
 <details>
-<summary><b>User Creation & Auth0 (1d)</b> ✅</summary>
-
-- [x] Create Auth0 app + get credentials
-- [x] Backend: User model (with Auth0 user ID), first migration
-- [x] Backend: Auth0 token verification, protected routes
-- [x] Frontend: Auth0Provider setup, login/logout
-- [x] Test: login → token → protected routes → logout
-
-</details>
-
-<details>
 <summary><b>Frontend Scaffolding (0.5d)</b> ✅</summary>
 
 - [x] `npm create vite@latest frontend -- --template react-ts`
 - [x] Install: React Router, React Query, Axios, @auth0/auth0-react
 - [x] Project structure: components/, pages/, api/, types/
 - [x] API client + React Query provider
+
+</details>
+
+<details>
+<summary><b>User Authentication & Creation (2d)</b> ✅</summary>
+
+- [x] Create Auth0 app + get credentials
+- [x] Backend: User model with username field + migration
+- [x] Backend: Auth0 token verification, protected routes
+- [x] Backend: `/users/me` endpoints (POST/GET)
+- [x] Backend: Auto-create user dependency
+- [x] Frontend: Auth0Provider setup, login/logout
+- [x] Frontend: Username selection modal
+- [x] Frontend: User sync with backend
+- [x] Test: signup → username → user created in DB
 
 </details>
 
@@ -55,59 +59,45 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 </details>
 
 <details open>
-<summary><b>Design & UI - Login Page (0.5d)</b> 🔄 IN PROGRESS</summary>
+<summary><b>Login Page & User State (1d)</b> 🔄 IN PROGRESS</summary>
 
-**Figma Make:**
-- [x] Reference original QuestionAura design
-- [x] Design login page in Figma Make
-- [ ] Set up design tokens (colors, typography, spacing)
-- [ ] Create component library for reusable elements
-- [ ] Export components/design system
-
-**Frontend Implementation:**
-- [x] Create Login page component
-- [x] Integrate Auth0 login button
-- [ ] Add loading and error states
+- [x] Login page component with Auth0 integration
+- [x] Username validation and error handling
+- [x] Cache user info in React Query
+- [x] Display user info in navbar/header
+- [ ] Loading screen component
+- [x] Test: logout clears cache
 
 </details>
 
 <details>
-<summary><b>User Persistence & Caching (1d)</b> ⏳ TODO</summary>
+<summary><b>Demo User & Seeding (0.5d)</b> ⏳ TODO</summary>
 
-**Backend:**
-- [x] `POST /users` - Create user in DB after first Auth0 login
-- [x] `GET /users/me` - Get current user from DB
-- [x] Middleware/dependency to auto-create user if doesn't exist
-
-**Frontend:**
-- [x] Handle Auth0 redirect/callback properly
-- [x] API client with automatic auth token headers
-- [x] Create user in DB on first login (call POST /users)
-- [ ] Cache user info in React Query
-- [ ] Display user info in UI
-
-**Testing:**
-- [x] Test: user created in DB on first login
-- [x] Test: user info cached and persists on refresh
-- [ ] Test: logout clears cache
+- [ ] Seed demo user account in database
+- [ ] Enable demo login portal on login page
+- [ ] Seed 3-5 sample questions with answers
+- [ ] Test demo login flow
 
 </details>
+
 <details>
-<summary><b>View Questions (2d)</b> ⏳ TODO</summary>
+<summary><b>Questions & Answers (3d)</b> ⏳ TODO</summary>
 
 - [ ] Backend: Question, Answer, Vote models + migration
-- [ ] Backend: `GET /questions` endpoint
-- [ ] Backend: Seed 3-5 questions
-- [ ] Frontend: Questions page + fetch/display
-- [ ] Test in browser
+- [ ] Backend: Question CRUD endpoints
+- [ ] Backend: Answer CRUD endpoints
+- [ ] Frontend: Questions list page
+- [ ] Frontend: Question detail page
+- [ ] Frontend: Post question/answer forms
+- [ ] Test full Q&A flow
 
 </details>
 
 ---
 
 ## Parking Lot
-Post questions/answers, voting, search, images, deployment, testing
+Voting system, search/filtering, user profiles, media upload (S3/Cloudinary), component library, deployment, testing
 
 ---
 
-**Next**: User persistence & caching
+**Next**: Complete user state caching + demo user setup 
