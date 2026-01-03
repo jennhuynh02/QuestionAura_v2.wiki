@@ -75,20 +75,20 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 <summary><b>User Persistence & Caching (1d)</b> ⏳ TODO</summary>
 
 **Backend:**
-- [ ] `POST /users` - Create user in DB after first Auth0 login
-- [ ] `GET /users/me` - Get current user from DB
-- [ ] Middleware/dependency to auto-create user if doesn't exist
+- [x] `POST /users` - Create user in DB after first Auth0 login
+- [x] `GET /users/me` - Get current user from DB
+- [x] Middleware/dependency to auto-create user if doesn't exist
 
 **Frontend:**
-- [ ] Handle Auth0 redirect/callback properly
-- [ ] API client with automatic auth token headers
-- [ ] Create user in DB on first login (call POST /users)
+- [x] Handle Auth0 redirect/callback properly
+- [x] API client with automatic auth token headers
+- [x] Create user in DB on first login (call POST /users)
 - [ ] Cache user info in React Query
 - [ ] Display user info in UI
 
 **Testing:**
-- [ ] Test: user created in DB on first login
-- [ ] Test: user info cached and persists on refresh
+- [x] Test: user created in DB on first login
+- [x] Test: user info cached and persists on refresh
 - [ ] Test: logout clears cache
 
 </details>
