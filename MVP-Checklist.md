@@ -73,10 +73,9 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 <details>
 <summary><b>Demo User & Seeding (0.5d)</b> ⏳ TODO</summary>
 
-- [ ] Seed demo user account in database
-- [ ] Enable demo login portal on login page
-- [ ] Seed 3-5 sample questions with answers
-- [ ] Test demo login flow
+- [x] Seed demo user account in database
+- [x] Enable demo login portal on login page
+- [x] Test demo login flow
 
 </details>
 
@@ -86,6 +85,7 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 - [ ] Backend: Question, Answer, Vote models + migration
 - [ ] Backend: Question CRUD endpoints
 - [ ] Backend: Answer CRUD endpoints
+- [ ] Seed 3-5 sample questions with answers
 - [ ] Frontend: Questions list page
 - [ ] Frontend: Question detail page
 - [ ] Frontend: Post question/answer forms
