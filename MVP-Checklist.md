@@ -58,20 +58,20 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details open>
-<summary><b>Login Page & User State (1d)</b> 🔄 IN PROGRESS</summary>
+<details>
+<summary><b>Login Page & User State (1d)</b> ✅</summary>
 
 - [x] Login page component with Auth0 integration
 - [x] Username validation and error handling
 - [x] Cache user info in React Query
 - [x] Display user info in navbar/header
-- [ ] Loading screen component
+- [x] Loading screen component
 - [x] Test: logout clears cache
 
 </details>
 
 <details>
-<summary><b>Demo User & Seeding (0.5d)</b> ⏳ TODO</summary>
+<summary><b>Demo User & Seeding (0.5d)</b> ✅</summary>
 
 - [x] Seed demo user account in database
 - [x] Enable demo login portal on login page
@@ -79,8 +79,8 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details>
-<summary><b>Questions & Answers (3d)</b> ⏳ TODO</summary>
+<details open>
+<summary><b>Questions & Answers (3d)</b> 🔄 IN PROGRESS</summary>
 
 - [ ] Backend: Question, Answer, Vote models + migration
 - [ ] Backend: Question CRUD endpoints
@@ -99,5 +99,3 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 Voting system, search/filtering, user profiles, media upload (S3/Cloudinary), component library, deployment, testing
 
 ---
-
-**Next**: Complete user state caching + demo user setup 
