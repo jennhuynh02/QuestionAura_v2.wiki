@@ -1,67 +1,84 @@
 # Database Schema
 
-## **`users`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `email`           | string        | not null,indexed,unique |
-| `first_name`      | string        | not null,indexed        |
-| `last_name`       | string        | not null,indexed        |
-| `password_digest` | string        | not null                |
-| `session_token`   | string        | not null,indexed,unique |
+## `users`
+
+| Column Name   | Data Type    | Details                                  |
+|--------------|-------------|-------------------------------------------|
+| `id`         | integer     | not null, primary key                     |
+| `auth0_id`   | varchar     | not null, indexed, unique                 |
+| `email`      | varchar     | not null, indexed, unique                 |
+| `username`   | varchar(20) | not null, indexed, unique                 |
+| `created_at` | timestamptz | not null, default now()                   |
+| `updated_at` | timestamptz | not null, default now()                   |
+
 * has_many questions
 * has_many answers
-
-## **`questions`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `topic_id`        | integer       | not null,indexed,foreign key |
-| `ask`             | string        | not null                |
-| `asker_id`        | integer       | not null,indexed,foreign key |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
-* has_many answers
-* belongs_to user
-  * `asker_id` references `users` table
-* belongs_to topic
-  * `topic_id` references `topics` table
-
-## **`answers`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `question_id`     | integer       | not null,indexed,foreign key |
-| `answers`         | text          | not null                |
-| `responder_id`    | integer       | not null,indexed,foreign key |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
 * has_many comments
-* belongs_to question
-  * `question_id` references `questions` table
-* belongs_to user
-  * `responder_id` references `users` table
 
+---
 
-## **`comments`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `answer_id`       | integer       | not null,indexed,foreign key |
-| `body`            | text          | not null                |
-| `commenter_id`    | integer       | not null,indexed,foreign key |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
-* belongs_to user
-  * `commenter_id` references `users` table
-* belongs_to answer
-  * `answer_id` references `answers` table
+## `questions`
 
+| Column Name   | Data Type    | Details                                  |
+|--------------|-------------|-------------------------------------------|
+| `id`         | integer     | not null, primary key                     |
+| `user_id`    | integer     | not null, indexed, foreign key            |
+| `title`      | varchar     | not null                                  |
+| `body`       | text        | not null                                  |
+| `topic_id`   | integer     | indexed, foreign key                      |
+| `created_at` | timestamptz | not null, default now()                   |
+| `updated_at` | timestamptz | not null, default now()                   |
 
-## **`topics`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `name`            | string        | not null,indexed,unique        |
+* belongs_to user  
+  * `user_id` references `users.id`
+* belongs_to topic  
+  * `topic_id` references `topics.id`
+* has_many answers
+
+---
+
+## `answers`
+
+| Column Name   | Data Type    | Details                                  |
+|--------------|-------------|-------------------------------------------|
+| `id`         | integer     | not null, primary key                     |
+| `question_id`| integer     | not null, indexed, foreign key            |
+| `user_id`    | integer     | not null, indexed, foreign key            |
+| `body`       | text        | not null                                  |
+| `created_at` | timestamptz | not null, default now()                   |
+| `updated_at` | timestamptz | not null, default now()                   |
+
+* belongs_to question  
+  * `question_id` references `questions.id`
+* belongs_to user  
+  * `user_id` references `users.id`
+* has_many comments
+
+---
+
+## `comments`
+
+| Column Name   | Data Type    | Details                                  |
+|--------------|-------------|-------------------------------------------|
+| `id`         | integer     | not null, primary key                     |
+| `answer_id`  | integer     | not null, indexed, foreign key            |
+| `user_id`    | integer     | not null, indexed, foreign key            |
+| `body`       | text        | not null                                  |
+| `created_at` | timestamptz | not null, default now()                   |
+| `updated_at` | timestamptz | not null, default now()                   |
+
+* belongs_to answer  
+  * `answer_id` references `answers.id`
+* belongs_to user  
+  * `user_id` references `users.id`
+
+---
+
+## `topics`
+
+| Column Name | Data Type | Details                         |
+|------------|-----------|----------------------------------|
+| `id`       | integer   | not null, primary key            |
+| `name`     | varchar   | not null, indexed, unique        |
 
 * has_many questions
