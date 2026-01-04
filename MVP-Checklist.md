@@ -93,9 +93,44 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
+<details>
+<summary><b>Media Upload (1d)</b> ⏳ TODO</summary>
+
+- [ ] Provision image hosting (AWS S3 or equivalent)
+- [ ] Backend: Signed upload URL endpoint
+- [ ] Backend: Persist image metadata (owner, entity type, URL)
+- [ ] Frontend: Image upload component
+- [ ] Attach images to questions and answers
+- [ ] Enforce file size, type, and count limits
+
+</details>
+
+<details>
+<summary><b>Search & Filtering (1d)</b> ⏳ TODO</summary>
+
+- [ ] Backend: Search questions by keyword
+- [ ] Backend: Filter questions (author, date, popularity)
+- [ ] Backend: Pagination support
+- [ ] Frontend: Search input with debounce
+- [ ] Frontend: Filter and sort controls
+- [ ] Sync search state with URL params
+
+</details>
+
+<details>
+<summary><b>Deployment (1d)</b> ⏳ TODO</summary>
+
+- [ ] Frontend deployment on Vercel
+- [ ] Backend deployment + production database
+- [ ] Configure Auth0 production callbacks and origins
+- [ ] Configure environment variables (frontend + backend)
+- [ ] Seed production demo data
+- [ ] Smoke test auth, CRUD, media, and search flows
+
+</details>
+
 ---
 
 ## Parking Lot
-Voting system, search/filtering, user profiles, media upload (S3/Cloudinary), component library, deployment, testing
+Voting system, user profiles, component library, testing
 
----
