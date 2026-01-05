@@ -109,10 +109,8 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 - [x] Backend: Pagination support
 - [ ] Backend: Search questions by keyword
-- [ ] Backend: Filter questions (author, date, popularity)
 - [x] Frontend: Pagination
 - [ ] Frontend: Search input with debounce
-- [ ] Frontend: Filter and sort controls
 - [ ] Sync search state with URL params
 
 </details>
