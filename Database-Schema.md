@@ -24,7 +24,7 @@
 | `id`         | integer     | not null, primary key                     |
 | `user_id`    | integer     | not null, indexed, foreign key            |
 | `title`      | varchar     | not null                                  |
-| `body`       | text        | not null                                  |
+| `ask`       | text        | not null                                  |
 | `topic_id`   | integer     | indexed, foreign key                      |
 | `created_at` | timestamptz | not null, default now()                   |
 | `updated_at` | timestamptz | not null, default now()                   |
@@ -44,7 +44,7 @@
 | `id`         | integer     | not null, primary key                     |
 | `question_id`| integer     | not null, indexed, foreign key            |
 | `user_id`    | integer     | not null, indexed, foreign key            |
-| `body`       | text        | not null                                  |
+| `response`       | text        | not null                                  |
 | `created_at` | timestamptz | not null, default now()                   |
 | `updated_at` | timestamptz | not null, default now()                   |
 
