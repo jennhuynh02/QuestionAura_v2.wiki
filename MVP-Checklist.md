@@ -82,12 +82,12 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 <details open>
 <summary><b>Questions & Answers (3d)</b> 🔄 IN PROGRESS</summary>
 
-- [x] Backend: Question, Answer, Vote models + migration
+- [x] Backend: Question, Answer, Topic models + migration
 - [x] Backend: Question CRUD endpoints
 - [x] Backend: Answer CRUD endpoints
-- [ ] Seed 3-5 sample questions with answers
-- [ ] Frontend: Questions list page
-- [ ] Frontend: Question detail page
+- [x] Seed 3-5 sample questions with answers
+- [x] Frontend: Questions list page
+- [x] Frontend: Question detail page
 - [ ] Frontend: Post question/answer forms
 - [ ] Test full Q&A flow
 
