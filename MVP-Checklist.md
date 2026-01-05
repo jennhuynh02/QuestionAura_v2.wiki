@@ -93,20 +93,19 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details open>
-<summary><b>Media Upload (1d)</b> 🔄 IN PROGRESS</summary>
+<details>
+<summary><b>Media Upload (1d)</b>✅</summary>
 
-- [ ] Provision image hosting (AWS S3 or equivalent)
-- [ ] Backend: Signed upload URL endpoint
-- [ ] Backend: Persist image metadata (owner, entity type, URL)
-- [ ] Frontend: Image upload component
-- [ ] Attach images to questions and answers
-- [ ] Enforce file size, type, and count limits
+- [x] Provision image hosting (Cloudinary)
+- [x] Backend: Signed upload URL endpoint
+- [x] Frontend: Image upload component
+- [x] Attach images to questions and answers
+- [x] Enforce file size, type, and count limits
 
 </details>
 
-<details>
-<summary><b>Search & Filtering (1d)</b> ⏳ TODO</summary>
+<details open>
+<summary><b>Search & Filtering (1d)</b> 🔄 IN PROGRESS</summary>
 
 - [ ] Backend: Search questions by keyword
 - [ ] Backend: Filter questions (author, date, popularity)
