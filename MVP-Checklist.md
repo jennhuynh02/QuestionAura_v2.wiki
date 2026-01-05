@@ -79,8 +79,8 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details open>
-<summary><b>Questions & Answers (3d)</b> 🔄 IN PROGRESS</summary>
+<details>
+<summary><b>Questions & Answers (3d)</b>✅</summary>
 
 - [x] Backend: Question, Answer, Topic models + migration
 - [x] Backend: Question CRUD endpoints
@@ -93,8 +93,8 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details>
-<summary><b>Media Upload (1d)</b> ⏳ TODO</summary>
+<details open>
+<summary><b>Media Upload (1d)</b> 🔄 IN PROGRESS</summary>
 
 - [ ] Provision image hosting (AWS S3 or equivalent)
 - [ ] Backend: Signed upload URL endpoint
