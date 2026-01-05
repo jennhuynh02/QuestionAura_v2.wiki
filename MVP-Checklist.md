@@ -1,7 +1,7 @@
 # MVP Checklist
 
 ## Stack
-Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React Query | Auth: Auth0
+Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React Query | Auth: Auth0 | Image Hosting: Cloudinary
 
 ---
 
