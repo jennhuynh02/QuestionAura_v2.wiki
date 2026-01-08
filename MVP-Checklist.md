@@ -104,8 +104,8 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 </details>
 
-<details open>
-<summary><b>Search & Filtering (1d)</b> 🔄 IN PROGRESS</summary>
+<details>
+<summary><b>Search & Filtering (1d)</b>✅</summary>
 
 - [x] Backend: Pagination support
 - [x] Backend: Search questions by keyword
@@ -114,7 +114,7 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 </details>
 
 <details>
-<summary><b>Deployment (1d)</b> ⏳ TODO</summary>
+<summary><b>Deployment (1d)</b>✅</summary>
 
 - [x] Frontend deployment on Render
 - [x] Backend deployment + production database
@@ -127,6 +127,7 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 
 ---
 
-## Parking Lot
-Voting system, user profiles, component library, testing
+## Parking Lot  
+- 🔄 IN PROGRESS
+  - Voting system, user profiles, component library, testing
 
