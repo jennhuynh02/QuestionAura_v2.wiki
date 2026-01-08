@@ -110,20 +110,18 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 - [x] Backend: Pagination support
 - [x] Backend: Search questions by keyword
 - [x] Frontend: Pagination
-- [ ] Frontend: Search input with debounce
-- [ ] Sync search state with URL params
 
 </details>
 
 <details>
 <summary><b>Deployment (1d)</b> ⏳ TODO</summary>
 
-- [ ] Frontend deployment on Vercel
-- [ ] Backend deployment + production database
-- [ ] Configure Auth0 production callbacks and origins
-- [ ] Configure environment variables (frontend + backend)
-- [ ] Seed production demo data
-- [ ] Smoke test auth, CRUD, media, and search flows
+- [x] Frontend deployment on Render
+- [x] Backend deployment + production database
+- [x] Configure Auth0 production callbacks and origins
+- [x] Configure environment variables (frontend + backend)
+- [x] Seed production demo data
+- [x] Smoke test auth, CRUD, media, and search flows
 
 </details>
 
