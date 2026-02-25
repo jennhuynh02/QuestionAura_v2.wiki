@@ -122,6 +122,7 @@ Backend: FastAPI + SQLAlchemy + PostgreSQL | Frontend: Vite + React + TS + React
 - [x] Configure environment variables (frontend + backend)
 - [x] Seed production demo data
 - [x] Smoke test auth, CRUD, media, and search flows
+- [x] Setup uptime monitoring for prod to ensure app service is always up
 
 </details>
 
